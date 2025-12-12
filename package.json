@@ -1,0 +1,19 @@
+{
+  "name": "6-dars-vazifa",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "config": "^4.1.1",
+    "express": "^5.2.1",
+    "pg": "^8.16.3",
+    "sequelize": "^6.37.7",
+    "shokhijakhon-error-handler": "^1.1.0"
+  }
+}

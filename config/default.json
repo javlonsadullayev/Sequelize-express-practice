@@ -1,0 +1,8 @@
+{
+    "PORT": 4000,
+    "DB_NAME": "lesson6",
+    "DB_HOST": "localhost",
+    "DB_PASSWORD": "qwerty1906",
+    "DB_PORT": 5432,
+    "DB_USER": "postgres"
+}
